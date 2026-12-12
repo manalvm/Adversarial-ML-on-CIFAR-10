@@ -1,0 +1,27 @@
+# Large Kaggle result archives (over GitHub's 100 MB file limit)
+*.zip
+
+# Data, models and generated outputs (recreated by running the notebooks)
+data/
+*_outputs/
+project/
+*.pt
+*.pth
+*.npz
+*.npy
+
+# Office lock files and system files
+~$*
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Editor
+.vscode/
